@@ -1,4 +1,4 @@
-Open Identity Platform Community offers commercial support for Open Source products under our approved vendors.
+Open Identity Platform Community offers commercial support for Open Source products from our approved vendors.
 
 Contact them to inquire about hourly rates as well as extended Service Level Agreement support options.
 
