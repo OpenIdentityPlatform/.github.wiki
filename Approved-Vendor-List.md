@@ -2,9 +2,10 @@ Open Identity Platform Community offers commercial support for Open Source produ
 
 Contact them to inquire about hourly rates as well as extended Service Level Agreement support options.
 
-| Company                                              | Email for RFP          | 
+| Company                                              | for RFP                | 
 |------------------------------------------------------|------------------------|
 | [Orchitech Solutions, s.r.o.](https://orchi.tech/en) |  info@orchitech.cz     |
-| [3A Systems, LLC ](https://support.3a-systems.ru/)   |  support@3a-systems.ru |
+| [3A Systems, LLC](https://support.3a-systems.ru/)    |  support@3a-systems.ru |
+| [Retroid Labs S.L.](https://retroidlab.com)          |  info@retroidlab.com   |
 
 Join us: [approved vendor request](https://github.com/OpenIdentityPlatform/.github/issues/new?assignees=&labels=&projects=&template=approved-vendor-request.md&title=Add+approved+vendor%3A+%5Bcompany+name%5D)
