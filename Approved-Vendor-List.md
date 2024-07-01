@@ -1,3 +1,7 @@
+Open Identity Platform Community offers commercial support for Open Source products under our approved vendors.
+
+Contact them to inquire about hourly rates as well as extended Service Level Agreement support options.
+
 | Company                                              | Email for RFP          | 
 |------------------------------------------------------|------------------------|
 | [Orchitech Solutions, s.r.o.](https://orchi.tech/en) |  info@orchitech.cz     |
