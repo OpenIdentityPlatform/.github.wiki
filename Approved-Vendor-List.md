@@ -5,7 +5,6 @@ Contact them to inquire about hourly rates as well as extended Service Level Agr
 | Company                                              | Country  | for RFP               | 
 |------------------------------------------------------|----------|-----------------------|
 | [Orchitech Solutions, s.r.o.](https://orchi.tech/en) |  Czech   | info@orchitech.cz     |
-| [Tirasa S.r.l.](https://www.tirasa.net/en/)          |  Italy   | info@tirasa.net       |
 | [OSSTech Corporation](https://www.osstech.co.jp/)    |  Japan   | info@osstech.co.jp    |
 | [Retroid Labs S.L.](https://retroidlab.com/)         |  Spain   | aml@retroidlab.com    |
 | [3A Systems, LLC](https://www.3a-systems.ru/)        |  Russia  | sales@3a-systems.ru   |
