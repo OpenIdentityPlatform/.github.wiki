@@ -1,3 +1,3 @@
-📄[Documentation](https://doc.openidentityplatform.org/) &nbsp;&nbsp;&nbsp; 💡[Request Features](https://github.com/orgs/OpenIdentityPlatform/discussions/5) &nbsp;&nbsp;&nbsp;  💪[Approved Vendor](https://github.com/OpenIdentityPlatform/.github/wiki/Approved-Vendor-List)
+<nobr>📄[Documentation](https://doc.openidentityplatform.org/)</nobr> &nbsp;&nbsp;&nbsp; <nobr>💪[Approved Vendor](https://github.com/OpenIdentityPlatform/.github/wiki/Approved-Vendor-List)</nobr>  &nbsp;&nbsp;&nbsp;  <nobr>💡[Ideas](https://github.com/orgs/OpenIdentityPlatform/discussions/5)</nobr>
 
 [![Open Identity Platform](https://www.openidentityplatform.org/assets/img/oip-star.png?ver3)](https://github.com/OpenIdentityPlatform)
