@@ -1,1 +1,1 @@
-Welcome to the .github wiki!
+Welcome to Open Identity Platform Community!
