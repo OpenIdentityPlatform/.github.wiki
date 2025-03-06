@@ -1,6 +1,6 @@
 Open Identity Platform Community offers commercial support for Open Source products from our approved vendors.
 
-Contact them to inquire about hourly rates as well as extended Service Level Agreement support options.
+Contact them to inquire about hourly rates as well as extended Service Level Agreement (SLA) support options.
 
 | Company                                              | Country  | for RFP               | 
 |------------------------------------------------------|----------|-----------------------|
