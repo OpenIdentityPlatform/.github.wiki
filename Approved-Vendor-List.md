@@ -17,6 +17,5 @@ or extended technical support from our approved vendors:
 Contact us to inquire about hourly rates, as well as extended Service Level Agreement (SLA) support options.
 
 Join us: [approved vendor request](https://github.com/OpenIdentityPlatform/.github/issues/new?assignees=&labels=support%2Ccommercial&projects=&template=approved-vendor-request.md&title=New+approved+vendor%3A+%5Bcompany+name%5D)
-![Hosted Identity Provider Configuration](
 
 <img width="200" alt="Premium quality" src="https://raw.githubusercontent.com/wiki/OpenIdentityPlatform/.github/images/premium-quality.jpg" />
