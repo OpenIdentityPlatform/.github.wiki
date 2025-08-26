@@ -1,4 +1,4 @@
-The `Open Identity Platform Community` offers commercial support for Open Source products directly:
+The [Open Identity Platform Community](https://opencollective.com/openidentityplatform) offers commercial support for Open Source products directly:
 * [OpenDJ Standard Support](https://opencollective.com/openidentityplatform/projects/opendj/contribute/opendj-standard-support-92495)
 * [OpenAM Standard Support](https://opencollective.com/openidentityplatform/projects/openam/contribute/openam-standard-support-92496)
 * [OpenIG Standard Support](https://opencollective.com/openidentityplatform/projects/openig/contribute/openig-standard-support-92497)
