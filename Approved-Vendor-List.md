@@ -4,7 +4,7 @@ The [Open Identity Platform Community](https://opencollective.com/openidentitypl
 * [OpenIG Standard Support](https://opencollective.com/openidentityplatform/projects/openig/contribute/openig-standard-support-92497)
 * [OpenIDM Standard Support](https://opencollective.com/openidentityplatform/projects/openidm/contribute/openidm-standard-support-92498)
 
-or extended services and technical support from our *Approved vendors*: 
+or extended services and technical support from our **Approved vendors**: 
 
 | Approved vendor                                          | Country    | for RFP               | 
 |----------------------------------------------------------|------------|-----------------------|
