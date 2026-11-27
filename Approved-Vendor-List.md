@@ -1,4 +1,4 @@
-The companies listed below are independent vendors that provide services for Open Identity Platform products, including consulting, implementation, migration, and technical support.
+The companies listed below are independent vendors that provide services for [Open Identity Platform](https://github.com/OpenIdentityPlatform) products, including consulting, implementation, migration, and technical support.
 
 Contact a vendor directly to request a quote or ask about hourly rates and service-level agreement (SLA) options.
 
