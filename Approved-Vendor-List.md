@@ -1,22 +1,27 @@
-The [Open Identity Platform Community](https://opencollective.com/openidentityplatform) offers [Professional Services](https://opencollective.com/openidentityplatform/contribute/professional-consulting-and-integration-services-92645) and commercial support for Open Source products directly:
-* [OpenDJ Standard Support](https://opencollective.com/openidentityplatform/projects/opendj/contribute/opendj-standard-support-92495)
-* [OpenAM Standard Support](https://opencollective.com/openidentityplatform/projects/openam/contribute/openam-standard-support-92496)
-* [OpenIG Standard Support](https://opencollective.com/openidentityplatform/projects/openig/contribute/openig-standard-support-92497)
-* [OpenIDM Standard Support](https://opencollective.com/openidentityplatform/projects/openidm/contribute/openidm-standard-support-92498)
+The companies listed below are independent vendors that provide services for Open Identity Platform products, including consulting, implementation, migration, and technical support.
 
-or extended services and technical support from our **Approved vendors**: 
+Contact a vendor directly to request a quote or ask about hourly rates and service-level agreement (SLA) options.
 
-| Approved vendor                                          | Country    | for RFP               | 
-|----------------------------------------------------------|------------|-----------------------|
-| [Orchitech Solutions, s.r.o.](https://orchi.tech/en)     |  Czechia   | [info@orchitech.cz](mailto:info@orchitech.cz?subject=RFP%3A%20Open%20Identity%20Platform)     |
-| [OSSTech Corporation](https://www.osstech.co.jp/)        |  Japan     | [info@osstech.co.jp](mailto:info@osstech.co.jp?subject=RFP%3A%20Open%20Identity%20Platform)    |
-| [3A Systems, LLC](https://www.3a-systems.ru/)            |  Russia    | [sales@3a-systems.ru](mailto:sales@3a-systems.ru?subject=RFP%3A%20Open%20Identity%20Platform)   |
-| [Identity Fusion, Inc.](https://www.identityfusion.com/) |  US/UK     | [info@identityfusion.com](mailto:info@identityfusion.com?subject=RFP%3A%20Open%20Identity%20Platform) |
+| Approved vendor | Location | Contact email |
+| --- | --- | --- |
+| [Orchitech Solutions, s.r.o.](https://orchi.tech/en/) | Czechia | [info@orchitech.cz](mailto:info@orchitech.cz) |
+| [OSSTech Corporation](https://www.osstech.co.jp/) | Japan | [info@osstech.co.jp](mailto:info@osstech.co.jp) |
+| [3A Systems, LLC](https://www.3a-systems.ru/) | Russia | [sales@3a-systems.ru](mailto:sales@3a-systems.ru) |
+| [Identity Fusion, Inc.](https://www.identityfusion.com/) | United States and United Kingdom | [info@identityfusion.com](mailto:info@identityfusion.com) |
 
-Approved vendors are trusted partners who have demonstrated excellence in delivering Open Identity Platform solutions and services.
+## Professional services and standard support through Open Collective
 
-Contact us to inquire about hourly rates, or extended Service Level Agreement (SLA) support options.
+For a quote on consulting, customization, or implementation, see [Professional Services](https://opencollective.com/openidentityplatform/contribute/professional-consulting-and-integration-services-92645) or email [sales@openidentityplatform.org](mailto:sales@openidentityplatform.org).
 
-Join us: [approved vendor request](https://github.com/OpenIdentityPlatform/.github/issues/new?assignees=&labels=support%2Ccommercial&projects=&template=approved-vendor-request.md&title=New+approved+vendor%3A+%5Bcompany+name%5D)
+Annual Standard Support plans are available through Open Collective.
 
-<img width="200" alt="Premium quality" src="https://raw.githubusercontent.com/wiki/OpenIdentityPlatform/.github/images/premium-quality.jpg" />
+- [OpenDJ Standard Support](https://opencollective.com/openidentityplatform/projects/opendj/contribute/opendj-standard-support-92495)
+- [OpenAM Standard Support](https://opencollective.com/openidentityplatform/projects/openam/contribute/openam-standard-support-92496)
+- [OpenIG Standard Support](https://opencollective.com/openidentityplatform/projects/openig/contribute/openig-standard-support-92497)
+- [OpenIDM Standard Support](https://opencollective.com/openidentityplatform/projects/openidm/contribute/openidm-standard-support-92498)
+
+## Apply to become an approved vendor
+
+[Submit an approved vendor application](https://github.com/OpenIdentityPlatform/.github/issues/new?template=approved-vendor-request.md) with your company’s contact details and experience with Open Identity Platform products.
+
+[![Sponsors](https://opencollective.com/OpenIdentityPlatform/sponsors.svg?width=891)](https://opencollective.com/OpenIdentityPlatform)
